@@ -1,0 +1,8 @@
+{
+  "name": "figma-console",
+  "displayName": "Figma Console",
+  "version": "1.0.0",
+  "description": "Standalone Figma Desktop plugin for Antigravity: local Figma MCP server (Desktop Bridge for Design, FigJam, Slides, tokens, and audits), workflow skill, Plugin API prelude, offline WCAG/token CLI helper, and PreToolUse safety guard.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/southleft/figma-console-mcp"
+}

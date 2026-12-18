@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "figma-console": {
+      "command": "npx",
+      "args": ["--yes", "figma-console-mcp@latest"],
+      "env": {
+        "FIGMA_TOOLSETS": "all",
+        "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "FIGMA_ACCESS_TOKEN",
+          "title": "Figma Personal Access Token",
+          "description": "Personal access token from Figma Account Settings -> Security (File content, File versions, Library content, Library assets, Comments, Current user).",
+          "link": "https://www.figma.com/developers/api#access-tokens"
+        }
+      ]
+    }
+  }
+}
